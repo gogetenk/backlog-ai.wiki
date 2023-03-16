@@ -158,18 +158,19 @@ En constituant une équipe solide avec des compétences et une expertise diverse
 
 Sur la base de notre étude de marché et de nos campagnes d'emailing à froid, nous avons estimé les projections financières suivantes pour les trois premières années d'AgileMind :
 
-#### Tarification des abonnements
+### Tarification des abonnements
 
+- Free Tier : 0 € par utilisateur par mois (limité à 5 user stories par jour)
 - Basique : 9 € par utilisateur par mois
 - Pro : 19 € par utilisateur par mois
 - Entreprise : 45 € par utilisateur par mois
 
-#### Taux de conversion (scénario pessimiste)
+### Taux de conversion (scénario pessimiste)
 
 - Prospects ayant montré de l'intérêt : taux de conversion de 1%
 - Prospects n'ayant pas montré d'intérêt : taux de conversion de 0,1%
 
-#### Ventilation des clients et ARPU
+### Ventilation des clients et ARPU
 
 Total des clients potentiels :
 - Prospects ayant montré de l'intérêt : 1% * 789 000 = 7 890
@@ -177,41 +178,54 @@ Total des clients potentiels :
 
 Total des clients potentiels : 7 890 + 711 = 8 601
 
-En supposant la répartition suivante des clients entre les trois niveaux d'abonnement :
-- Basique : 60%
-- Pro : 30%
+En supposant la répartition suivante des clients entre les quatre niveaux d'abonnement :
+- Free Tier : 20%
+- Basique : 50%
+- Pro : 20%
 - Entreprise : 10%
 
 L'ARPU serait :
-ARPU = 0,6 * 9 € + 0,3 * 19 € + 0,1 * 45 € = 16,50 € par mois
+ARPU = 0,2 * 0 € + 0,5 * 9 € + 0,2 * 19 € + 0,1 * 45 € = 12,60 € par mois
 
-#### Calcul des coûts de l'API GPT-4
+### Calcul des coûts de l'API GPT-4
 
-En supposant 5 000 jetons de texte par utilisateur par mois :
+Utilisateurs Free Tier (limités à 5 user stories par jour) :
 
-- Coût de l'invite : 5 000 jetons * 0,03 €/1 000 jetons = 0,15 € par utilisateur par mois
-- Coût de la réponse : 5 000 jetons * 0,06 €/1 000 jetons = 0,30 € par utilisateur par mois
-- Coût total de l'API GPT-4 par utilisateur par mois : 0,15 € + 0,30 € = 0,45 €
+Coût de l'API GPT-4 pour créer 5 user stories par jour (environ 63 tokens par user story) :
+63 tokens * 5 user stories = 315 tokens par jour
 
-#### Salaires
-  - Designer UX : 50 000 €/an (confirmé)
-  - Designer UI : 50 000 €/an (confirmé)
-  - Responsable marketing numérique : 55 000 €/an (confirmé)
-  - Développeur : 55 000 €/an (junior)
-  - Ventes : 55 000 €/an (confirmé)
-  - Total des salaires : 265 000 €/an
+Coût par jour pour un utilisateur Free Tier :
+315 tokens * 0,06 € / 1 000 tokens = 0,0189 € par jour
 
-#### Projections financières
+Coût mensuel pour un utilisateur Free Tier :
+0,0189 € * 30 jours = 0,567 € par mois
+
+Utilisateurs Payants (illimités) :
+
+Coût de l'API GPT-4 pour créer un backlog complet par jour (environ 1 522 tokens) :
+1 522 tokens * 0,06 € / 1 000 tokens = 0,09132 € par jour
+
+Coût mensuel pour un utilisateur Payant :
+0,09132 € * 30 jours = 2,7396 € par mois
+
+### Salaires
+
+- Designer UX : 50 000 €/an (confirmé)
+- Designer UI : 50 000 €/an (confirmé)
+- Responsable marketing numérique : 55 000 €/an (confirmé)
+- Développeur : 55 000 €/an (junior)
+- Ventes : 55 000 €/an (confirmé)
+- Total des salaires : 265 000 €/an
+
+### Projections financières
 
 | Année       | Utilisateurs | Revenus    | Dépenses API GPT-4 | Salaires       | Autres dépenses | Total des dépenses | Bénéfice net |
 |-------------|--------------|------------|--------------------|----------------|----------------|----------------|-------------|
-| Année 1     | 8 601        | 1 704 066 €| 46 532 €           | 265 000 €      | 24 078 €       | 335 610 €      | 1 368 456 € |
-| Année 2     | 17 202       | 3 408 132 €| 93 064 €           | 265 000 €      | 48 174 €       | 406 238 €      | 3 001 894 € |
-| Année 3     | 25 803       | 5 112 198 €| 139 596 €          | 265 000 €      | 4 014 €        | 408 610 €      | 4 703 588 € |
+| Année 1     | 8 601        | 1 300 152 €| 76 683 €           | 265 000 €      | 74 078 €       | 415 761 €      | 884 391 €   |
+| Année 2     | 17 202       | 2 600 304 €| 153 366 €          | 265 000 €      | 50 000 €       | 468 366 €      | 2 131 938 € |
+| Année 3     | 25 803       | 3 900 456 €| 230 049 €          | 265 000 €      | 50 000 €       | 545 049 €      | 3 355 407 € |
 
-- ARPU : 16,50 € par mois
+- ARPU : 12,60 € par mois
 - Coûts de l'API GPT-4 détaillés et inclus dans les dépenses
 - Hypothèse de dépenses minimales dans notre profession, car nous construirons la majeure partie de la solution et ne prévoyons pas de nous verser des salaires
 
-#### Rentabilité
-L'entreprise devient rentable dès la première année (dans les 3 mois), avec un bénéfice net de 1 368 456 €. La rentabilité augmente avec le temps, avec un bénéfice net cumulé de 9 073 938 € à la fin de la troisième année.
