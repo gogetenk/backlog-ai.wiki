@@ -36,7 +36,6 @@ Our target market includes:
 - Software development teams
 - Project managers and Scrum Masters
 - Product managers and product owners
-- Project management and agile consultants
 
 ## Competitive Analysis
 While there are several agile project management tools in the market, AgileMind differentiates itself by focusing on AI-driven automation and optimization of backlog management and user story creation. Key competitors include:
