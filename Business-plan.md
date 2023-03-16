@@ -97,7 +97,7 @@ A few tools in the market leverage AI to enhance the Agile project management pr
 
 #### Competitor doing both : ProPad
 
-Both AgileMind and ProdPad provide project and backlog management capabilities and integrate with popular project management tools. However, AgileMind sets itself apart with its AI-driven approach, utilizing GPT-4 for generating backlogs, user stories, and tasks based on natural language input. This can save time and effort for users and provide more accurate estimations of project timelines and budgets. Additionally, AgileMind aims to serve a broader audience, while ProdPad is primarily focused on product managers and product teams.
+Both AgileMind and ProdPad provide project and backlog management capabilities and integrate with popular project management tools. However, AgileMind sets itself apart with its AI-driven approach, utilizing GPT-4 for generating backlogs, user stories, and tasks based on user prompts. This can save time and effort for users and provide more accurate estimations of project timelines and budgets. Additionally, AgileMind aims to serve a broader audience, while ProdPad is primarily focused on product managers and product teams.
 
 | Feature                                      | AgileMind                                            | ProdPad                                           |
 |----------------------------------------------|------------------------------------------------------|---------------------------------------------------|
@@ -112,7 +112,7 @@ Both AgileMind and ProdPad provide project and backlog management capabilities a
 
 #### Competitive Advantage
 
-Our product, AgileMind, has a unique competitive advantage in the market. Unlike tools that integrate with project management platforms but lack AI-driven features, and standalone AI-powered tools that do not specifically address backlog management and user story creation, AgileMind is designed to leverage OpenAI's GPT-4 API for generating backlogs, user stories, and task prioritization based on natural language input. By connecting with popular project management platforms like Jira, Trello, and Asana, AgileMind delivers a more targeted and effective solution for Agile teams without requiring them to switch from their preferred project management tools.
+Our product, AgileMind, has a unique competitive advantage in the market. Unlike tools that integrate with project management platforms but lack AI-driven features, and standalone AI-powered tools that do not specifically address backlog management and user story creation, AgileMind is designed to leverage OpenAI's GPT-4 API for generating backlogs, user stories, and task prioritization based on markdown, gherkin or natural language input. By connecting with popular project management platforms like Jira, Trello, and Asana, AgileMind delivers a more targeted and effective solution for Agile teams without requiring them to switch from their preferred project management tools.
 
 
 
