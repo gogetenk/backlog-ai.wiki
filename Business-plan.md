@@ -72,6 +72,7 @@ Our target market includes:
 - Software development teams
 - Project managers and Scrum Masters
 - Product managers and product owners
+- Digital marketing agencies
 
 ## Competitive Analysis
 In this section, we will analyze the competitive landscape for AI-driven Agile backlog generation and user story creation services. Our primary competitors can be divided into two categories: tools that integrate with project management platforms and standalone AI-powered backlog management tools.
@@ -93,6 +94,20 @@ A few tools in the market leverage AI to enhance the Agile project management pr
 1. **Tara AI**: Tara AI is an AI-powered project management tool that automates project scoping, resource allocation, and sprint planning. While it does offer AI-driven features, its primary focus is on automating project scoping and resource management, rather than backlog management and user story generation.
 
 2. **Forecast**: Forecast is an AI-driven project and resource management platform designed to help teams make better decisions and deliver projects more efficiently. Its AI capabilities include automating task assignment and predicting project timelines, but it doesn't focus on backlog management or user story generation.
+
+#### Competitor doing both : ProPad
+
+Both AgileMind and ProdPad provide project and backlog management capabilities and integrate with popular project management tools. However, AgileMind sets itself apart with its AI-driven approach, utilizing GPT-4 for generating backlogs, user stories, and tasks based on natural language input. This can save time and effort for users and provide more accurate estimations of project timelines and budgets. Additionally, AgileMind aims to serve a broader audience, while ProdPad is primarily focused on product managers and product teams.
+
+| Feature                                      | AgileMind                                            | ProdPad                                           |
+|----------------------------------------------|------------------------------------------------------|---------------------------------------------------|
+| Target Audience                              | Project managers, Agile coaches, Scrum masters, Product owners | Product managers, Product teams                 |
+| AI-Driven Backlog Generation                 | Yes                                                  | No                                                |
+| Integration with Project Management Tools    | Jira, Trello, Asana, GitHub Projects, Azure DevOps  | Jira, Trello, Asana                               |
+| AI-Generated Time and Budget Estimations     | Yes                                                  | No                                                |
+| Adaptation and Tailored Suggestions          | Yes                                                  | No                                                |
+| Collaboration and Visibility                 | Yes                                                  | Yes                                               |
+
 
 #### Competitive Advantage
 
