@@ -58,19 +58,43 @@ Our marketing and sales strategy includes:
 We will build a team of experienced software developers, product managers, and marketers to develop, launch, and promote AgileMind. A customer support team will also be in place to assist users and gather valuable feedback for product improvements.
 
 ## Financial Projections
-Our financial projections are based on a subscription pricing model with different tiers for varying team sizes, project numbers, and feature requirements.
 
-Year 1:
-- Revenue: $500,000
-- Expenses: $350,000
-- Net Income: $150,000
+Based on our market research and cold emailing campaigns, we have estimated the following financial projections for the first three years of AgileMind:
 
-Year 2:
-- Revenue: $1,200,000
-- Expenses: $700,000
-- Net Income: $500,000
+### Calculating ARPU (Average Revenue Per User):
 
-Year 3:
-- Revenue: $2,500,000
-- Expenses: $1,200,000
-- Net Income: $1,300,000
+We are offering three subscription tiers for AgileMind:
+
+1. **Basic**: $15 per user per month
+2. **Pro**: $25 per user per month
+3. **Enterprise**: $45 per user per month
+
+We anticipate that the distribution of subscriptions will be as follows:
+
+- 50% of users will choose the Basic subscription
+- 35% of users will choose the Pro subscription
+- 15% of users will choose the Enterprise subscription
+
+With this distribution, the ARPU can be calculated as follows:
+
+ARPU = (0.5 * $15) + (0.35 * $25) + (0.15 * $45) = $7.5 + $8.75 + $6.75 = $23
+
+### Year 1:
+
+- **Revenues**: $414,000 (1,500 users * $23 * 12 months)
+- **Expenses**: $96,000 (Marketing: $60,000, Infrastructure: $24,000, Other Overheads: $12,000)
+- **Net Income**: $318,000 (Revenues - Expenses)
+
+### Year 2:
+
+- **Revenues**: $828,000 (3,000 users * $23 * 12 months)
+- **Expenses**: $96,000 (Marketing: $60,000, Infrastructure: $24,000, Other Overheads: $12,000)
+- **Net Income**: $732,000 (Revenues - Expenses)
+
+### Year 3:
+
+- **Revenues**: $1,311,000 (4,750 users * $23 * 12 months)
+- **Expenses**: $96,000 (Marketing: $60,000, Infrastructure: $24,000, Other Overheads: $12,000)
+- **Net Income**: $1,215,000 (Revenues - Expenses)
+
+These financial projections take into account minimal expenses in areas unrelated to your profession and infrastructure costs for hosting your solution on a cloud provider like Heroku. Please note that these figures are based on assumptions and may vary depending on your business model, market, and strategy.
