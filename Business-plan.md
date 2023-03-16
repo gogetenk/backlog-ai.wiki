@@ -61,46 +61,49 @@ We will build a team of experienced software developers, product managers, and m
 
 Based on our market research and cold emailing campaigns, we have estimated the following financial projections for the first three years of AgileMind:
 
-### Calculating ARPU (Average Revenue Per User):
+#### Subscription Pricing
 
-We are offering three subscription tiers for AgileMind:
+- Basic: $9 per user per month
+- Pro: $19 per user per month
+- Enterprise: $45 per user per month
 
-1. **Basic**: $15 per user per month
-2. **Pro**: $25 per user per month
-3. **Enterprise**: $45 per user per month
+#### Conversion Rates (Pessimistic Scenario)
 
-We anticipate that the distribution of subscriptions will be as follows:
+- Prospects who have shown interest: 1% conversion rate
+- Prospects who haven't shown interest: 0.1% conversion rate
 
-- 50% of users will choose the Basic subscription
-- 35% of users will choose the Pro subscription
-- 15% of users will choose the Enterprise subscription
+#### Customer Breakdown and ARPU
 
-With this distribution, the ARPU can be calculated as follows:
+Total potential customers:
+- Prospects who have shown interest: 1% * 789,000 = 7,890
+- Prospects who haven't shown interest: 0.1% * 711,000 = 711
 
-ARPU = (0.5 * $15) + (0.35 * $25) + (0.15 * $45) = $7.5 + $8.75 + $6.75 = $23
+Total potential customers: 7,890 + 711 = 8,601
 
-### Estimating GPT-4 API costs:
+Assuming the following distribution of customers across the three subscription tiers:
+- Basic: 60%
+- Pro: 30%
+- Enterprise: 10%
 
-Based on the assumption that an average user generates 5,000 tokens of prompts and 10,000 tokens of completions per month, the GPT-4 API costs can be calculated as follows:
+The ARPU would be:
+ARPU = 0.6 * $9 + 0.3 * $19 + 0.1 * $45 = $16.50 per month
 
-- Cost of prompts: 5,000 tokens * ($0.03 / 1,000 tokens) = $0.15
-- Cost of completions: 10,000 tokens * ($0.06 / 1,000 tokens) = $0.60
-- Total cost per user: $0.15 + $0.60 = $0.75
+#### GPT-4 API Cost Calculation
 
-### Year 1:
+Assuming 5,000 tokens of prompt per user per month:
 
-- **Revenues**: $414,000 (1,500 users * $23 * 12 months)
-- **Expenses**: $109,500 (Marketing: $60,000, Infrastructure: $24,000, Other Overheads: $12,000, GPT-4 API: $13,500)
-- **Net Income**: $304,500 (Revenues - Expenses)
+- Prompt cost: 5,000 tokens * $0.03/1,000 tokens = $0.15 per user per month
+- Completion cost: 5,000 tokens * $0.06/1,000 tokens = $0.30 per user per month
+- Total GPT-4 API cost per user per month: $0.15 + $0.30 = $0.45
 
-### Year 2:
+#### Financial Projections (Pessimistic Scenario)
 
-- **Revenues**: $828,000 (3,000 users * $23 * 12 months)
-- **Expenses**: $123,000 (Marketing: $60,000, Infrastructure: $24,000, Other Overheads: $12,000, GPT-4 API: $27,000)
-- **Net Income**: $705,000 (Revenues - Expenses)
+| Year       | Users   | Revenues   | GPT-4 API Expenses | Other Expenses | Total Expenses | Net Income |
+|------------|---------|------------|--------------------|----------------|----------------|------------|
+| Year 1     | 8,601   | $1,704,066 | $46,532             | $70,078        | $116,610       | $1,587,456 |
+| Year 2     | 17,202  | $3,408,132 | $93,064             | $37,046        | $130,110       | $3,278,022 |
+| Year 3     | 25,803  | $5,112,198 | $139,596            | $4,014         | $143,610       | $4,968,588 |
 
-### Year 3:
-
-- **Revenues**: $1,311,000 (4,750 users * $23 * 12 months)
-- **Expenses**: $138,750 (Marketing: $60,000, Infrastructure: $24,000, Other Overheads: $12,000, GPT-4 API: $42,750)
-- **Net Income**: $1,172,250 (Revenues - Expenses)
+- ARPU: $16.50 per month
+- GPT-4 API costs detailed and included in expenses
+- Assumes minimal expenses in our profession
