@@ -191,19 +191,20 @@ Assuming 5,000 tokens of prompt per user per month:
 - Total GPT-4 API cost per user per month: $0.15 + $0.30 = $0.45
 
 #### Salaries
-  - UX Designer: $50,000/year
-  - UI Designer: $50,000/year
-  - Digital Marketer: $55,000/year
-  - Junior Developer: $55,000/year
-  - Total Salaries: $210,000/year
+  - UX Designer: $50,000/year (confirmed)
+  - UI Designer: $50,000/year (confirmed)
+  - Digital Marketer: $55,000/year (confirmed)
+  - Developer: $55,000/year (junior)
+  - Sales: $55,000/year (confirmed)
+  - Total Salaries: $265,000/year
 
-#### Financial Projections (Pessimistic Scenario)
+#### Financial Projections
 
-| Year       | Users   | Revenues   | GPT-4 API Expenses | Other Expenses | Total Expenses | Net Income |
-|------------|---------|------------|--------------------|----------------|----------------|------------|
-| Year 1     | 8,601   | $1,704,066 | $46,532             | $70,078        | $236,610       | $1,467,456 |
-| Year 2     | 17,202  | $3,408,132 | $93,064             | $37,046        | $340,110       | $3,068,022 |
-| Year 3     | 25,803  | $5,112,198 | $139,596            | $4,014         | $353,610       | $4,758,588 |
+| Year       | Users   | Revenues   | GPT-4 API Expenses | Salaries       | Other Expenses | Total Expenses | Net Income |
+|------------|---------|------------|--------------------|----------------|----------------|----------------|------------|
+| Year 1     | 8,601   | $1,704,066 | $46,532             | $265,000       | $24,078        | $335,610       | $1,368,456 |
+| Year 2     | 17,202  | $3,408,132 | $93,064             | $265,000       | $48,174        | $406,238       | $3,001,894 |
+| Year 3     | 25,803  | $5,112,198 | $139,596            | $265,000       | $4,014         | $408,610       | $4,703,588 |
 
 - ARPU: $16.50 per month
 - GPT-4 API costs detailed and included in expenses
