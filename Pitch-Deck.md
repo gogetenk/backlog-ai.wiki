@@ -43,9 +43,26 @@
 - Dedicated customer support team
 
 ## 9. Financial Projections
-- Year 1: Revenue - $500,000, Expenses - $350,000, Net Income - $150,000
-- Year 2: Revenue - $1,200,000, Expenses - $700,000, Net Income - $500,000
-- Year 3: Revenue - $2,500,000, Expenses - $1,200,000, Net Income - $1,300,000
+
+Based on our market research and cold emailing campaigns, we have estimated the following financial projections for the first three years of AgileMind:
+
+### Year 1:
+
+- **Revenues**: $414,000
+- **Expenses**: $96,000 (Marketing: $60,000, Infrastructure: $24,000, Other Overheads: $12,000)
+- **Net Income**: $318,000
+
+### Year 2:
+
+- **Revenues**: $828,000
+- **Expenses**: $96,000 (Marketing: $60,000, Infrastructure: $24,000, Other Overheads: $12,000)
+- **Net Income**: $732,000
+
+### Year 3:
+
+- **Revenues**: $1,311,000
+- **Expenses**: $96,000 (Marketing: $60,000, Infrastructure: $24,000, Other Overheads: $12,000)
+- **Net Income**: $1,215,000
 
 ## 10. Ask
 - Investment and partnership opportunities to accelerate growth
