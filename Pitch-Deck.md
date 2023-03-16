@@ -44,25 +44,16 @@
 
 ## 9. Financial Projections
 
-Based on our market research and cold emailing campaigns, we have estimated the following financial projections for the first three years of AgileMind:
+| Year       | Users   | Revenues   | Expenses   | Net Income |
+|------------|---------|------------|------------|------------|
+| Year 1     | 1,500   | $414,000   | $109,500   | $304,500   |
+| Year 2     | 3,000   | $828,000   | $123,000   | $705,000   |
+| Year 3     | 4,750   | $1,311,000 | $138,750   | $1,172,250 |
 
-### Year 1:
-
-- **Revenues**: $414,000
-- **Expenses**: $96,000 (Marketing: $60,000, Infrastructure: $24,000, Other Overheads: $12,000)
-- **Net Income**: $318,000
-
-### Year 2:
-
-- **Revenues**: $828,000
-- **Expenses**: $96,000 (Marketing: $60,000, Infrastructure: $24,000, Other Overheads: $12,000)
-- **Net Income**: $732,000
-
-### Year 3:
-
-- **Revenues**: $1,311,000
-- **Expenses**: $96,000 (Marketing: $60,000, Infrastructure: $24,000, Other Overheads: $12,000)
-- **Net Income**: $1,215,000
+- ARPU: $23
+- GPT-4 API costs included in expenses
+- Assumes minimal expenses in areas related to our profession
+- Assumes infrastructure costs for hosting on a cloud provider like Heroku
 
 ## 10. Ask
 - Investment and partnership opportunities to accelerate growth
