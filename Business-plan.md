@@ -209,3 +209,6 @@ Assuming 5,000 tokens of prompt per user per month:
 - ARPU: $16.50 per month
 - GPT-4 API costs detailed and included in expenses
 - Assumes minimal expenses in our profession since we will build most of the solution and don't plan to pay ourselves in salaries
+
+#### Profitability
+The business becomes profitable in the first year (within 3 months), with a net income of $1,368,456. The profitability increases over time, with an accumulated net income of $9,073,938 by the end of the third year.
