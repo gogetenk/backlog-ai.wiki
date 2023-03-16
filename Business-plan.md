@@ -190,14 +190,21 @@ Assuming 5,000 tokens of prompt per user per month:
 - Completion cost: 5,000 tokens * $0.06/1,000 tokens = $0.30 per user per month
 - Total GPT-4 API cost per user per month: $0.15 + $0.30 = $0.45
 
+#### Salaries
+  - UX Designer: $50,000/year
+  - UI Designer: $50,000/year
+  - Digital Marketer: $55,000/year
+  - Junior Developer: $55,000/year
+  - Total Salaries: $210,000/year
+
 #### Financial Projections (Pessimistic Scenario)
 
 | Year       | Users   | Revenues   | GPT-4 API Expenses | Other Expenses | Total Expenses | Net Income |
 |------------|---------|------------|--------------------|----------------|----------------|------------|
-| Year 1     | 8,601   | $1,704,066 | $46,532             | $70,078        | $116,610       | $1,587,456 |
-| Year 2     | 17,202  | $3,408,132 | $93,064             | $37,046        | $130,110       | $3,278,022 |
-| Year 3     | 25,803  | $5,112,198 | $139,596            | $4,014         | $143,610       | $4,968,588 |
+| Year 1     | 8,601   | $1,704,066 | $46,532             | $70,078        | $236,610       | $1,587,456 |
+| Year 2     | 17,202  | $3,408,132 | $93,064             | $37,046        | $340,110       | $3,278,022 |
+| Year 3     | 25,803  | $5,112,198 | $139,596            | $4,014         | $353,610       | $4,968,588 |
 
 - ARPU: $16.50 per month
 - GPT-4 API costs detailed and included in expenses
-- Assumes minimal expenses in our profession
+- Assumes minimal expenses in our profession since we will build most of the solution and don't plan to pay ourselves in salaries
