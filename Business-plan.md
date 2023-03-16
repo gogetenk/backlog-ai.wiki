@@ -79,22 +79,28 @@ With this distribution, the ARPU can be calculated as follows:
 
 ARPU = (0.5 * $15) + (0.35 * $25) + (0.15 * $45) = $7.5 + $8.75 + $6.75 = $23
 
+### Estimating GPT-4 API costs:
+
+Based on the assumption that an average user generates 5,000 tokens of prompts and 10,000 tokens of completions per month, the GPT-4 API costs can be calculated as follows:
+
+- Cost of prompts: 5,000 tokens * ($0.03 / 1,000 tokens) = $0.15
+- Cost of completions: 10,000 tokens * ($0.06 / 1,000 tokens) = $0.60
+- Total cost per user: $0.15 + $0.60 = $0.75
+
 ### Year 1:
 
 - **Revenues**: $414,000 (1,500 users * $23 * 12 months)
-- **Expenses**: $96,000 (Marketing: $60,000, Infrastructure: $24,000, Other Overheads: $12,000)
-- **Net Income**: $318,000 (Revenues - Expenses)
+- **Expenses**: $109,500 (Marketing: $60,000, Infrastructure: $24,000, Other Overheads: $12,000, GPT-4 API: $13,500)
+- **Net Income**: $304,500 (Revenues - Expenses)
 
 ### Year 2:
 
 - **Revenues**: $828,000 (3,000 users * $23 * 12 months)
-- **Expenses**: $96,000 (Marketing: $60,000, Infrastructure: $24,000, Other Overheads: $12,000)
-- **Net Income**: $732,000 (Revenues - Expenses)
+- **Expenses**: $123,000 (Marketing: $60,000, Infrastructure: $24,000, Other Overheads: $12,000, GPT-4 API: $27,000)
+- **Net Income**: $705,000 (Revenues - Expenses)
 
 ### Year 3:
 
 - **Revenues**: $1,311,000 (4,750 users * $23 * 12 months)
-- **Expenses**: $96,000 (Marketing: $60,000, Infrastructure: $24,000, Other Overheads: $12,000)
-- **Net Income**: $1,215,000 (Revenues - Expenses)
-
-These financial projections take into account minimal expenses in areas unrelated to your profession and infrastructure costs for hosting your solution on a cloud provider like Heroku. Please note that these figures are based on assumptions and may vary depending on your business model, market, and strategy.
+- **Expenses**: $138,750 (Marketing: $60,000, Infrastructure: $24,000, Other Overheads: $12,000, GPT-4 API: $42,750)
+- **Net Income**: $1,172,250 (Revenues - Expenses)
