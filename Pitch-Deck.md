@@ -1,4 +1,4 @@
-# Pitch Deck: AgileMind
+# Pitch Deck: AgileMind.ai
 
 ## 1. Cover
 - AgileMind
