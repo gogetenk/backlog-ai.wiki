@@ -1,4 +1,4 @@
-# Business Plan: AgileMind
+# Business Plan: AgileMind.ai
 
 ## Table of Contents
 1. [Executive Summary](#executive-summary)
