@@ -178,14 +178,12 @@ Total des clients potentiels :
 
 Total des clients potentiels : 7 890 + 711 = 8 601
 
-En supposant la répartition suivante des clients entre les quatre niveaux d'abonnement :
-- Free Tier : 20%
-- Basique : 50%
-- Pro : 20%
-- Entreprise : 10%
+En supposant la répartition suivante des clients entre les deux niveaux d'abonnement :
+- Free Tier : 80%
+- Entreprise : 20%
 
 L'ARPU serait :
-ARPU = 0,2 * 0 € + 0,5 * 9 € + 0,2 * 19 € + 0,1 * 45 € = 12,60 € par mois
+ARPU = 0,8 * 0 € + 0,2 * 45 € = 9 € par mois
 
 ### Calcul des coûts de l'API GPT-4
 
